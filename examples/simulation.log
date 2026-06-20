@@ -1,0 +1,8 @@
+[SIM] Starting simulation...
+
+# CDC Violation example
+ERROR: CDC violation detected between async clock domains
+Affected module: Memory_Controller
+Suggestion: add synchronizer
+
+Simulation ended with fatal error.

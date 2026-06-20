@@ -1,0 +1,10 @@
+
+Run: regression_case_45
+Seed: 1713592
+INFO: running stage ...
+INFO: compiling ...
+WARNING: something happened but recovered
+Synthesis failed
+ERROR: synthesis error: failed to elaborate module u_wb_cache
+Module instance: Top #8666
+

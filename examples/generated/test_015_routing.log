@@ -1,0 +1,8 @@
+
+Run: regression_case_15
+Seed: 190651
+INFO: compiling ...
+Routing congestion detected
+ERROR: routing congestion in region Core Region 4 (congestion score 0.93)
+Module instance: u_mem #2266
+

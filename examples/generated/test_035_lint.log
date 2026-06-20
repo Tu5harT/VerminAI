@@ -1,0 +1,9 @@
+
+Run: regression_case_35
+Seed: 1644316
+INFO: running stage ...
+WARNING: something happened but recovered
+Linting stage summary
+ERROR: lint violation: signal width mismatch at u_top/u_if.
+Module instance: Memory_Controller #6396
+

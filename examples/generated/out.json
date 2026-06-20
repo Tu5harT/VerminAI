@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-06-20T19:15:04.013993Z",
+  "input": {
+    "logfile": "C:\\Users\\User\\Desktop\\Code\\VeriMindAI\\examples\\generated\\test_011_timing.log"
+  },
+  "failure": {
+    "raw_message": "SYNTHESIS FAILED",
+    "failure_type": "Synthesis Error",
+    "severity": "High",
+    "affected_modules": [
+      "an"
+    ],
+    "likely_root_cause": "Synthesis encountered fatal error conditions (e.g., unsupported constructs, unresolved references).",
+    "suggested_fix": "Locate the failing source file/line; fix unsupported constructs or syntax issues.",
+    "confidence": 87.0,
+    "signature": "b3ba68daecc530da98db"
+  },
+  "related_failures": []
+}

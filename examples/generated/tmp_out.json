@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-06-20T18:22:46.074503Z",
+  "input": {
+    "logfile": "examples\\generated\\test_060_routing.log"
+  },
+  "failure": {
+    "raw_message": "ERROR: routing congestion in region Core Region 4 (congestion score 0.93)",
+    "failure_type": "Routing Congestion",
+    "severity": "Critical",
+    "affected_modules": [
+      "region"
+    ],
+    "likely_root_cause": "Excessive cell density or insufficient routing resources in the impacted region.",
+    "suggested_fix": "Adjust floorplan constraints (utilization, core area, region-based constraints).",
+    "confidence": 88.0,
+    "signature": "7c0fb148dfb453e2c648"
+  },
+  "related_failures": []
+}

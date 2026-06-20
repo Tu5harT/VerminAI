@@ -1,0 +1,12 @@
+
+Run: regression_case_14
+Seed: 1177275
+INFO: running stage ...
+WARNING: something happened but recovered
+INFO: compiling ...
+Timing analysis report
+setup violation: path delay exceeded constraint
+Slack: -1.20ns (violated)
+ERROR: setup violation for u_core/u_alu/u_mul
+Module instance: u_core #2287
+

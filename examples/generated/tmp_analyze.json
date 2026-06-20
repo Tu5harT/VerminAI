@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-20T18:17:05.359259Z",
+  "input": {
+    "logfile": "examples\\generated\\test_001_sim.log"
+  },
+  "failure": {
+    "raw_message": "FATAL: assertion failed at time 12345 ps",
+    "failure_type": "Simulation Failure",
+    "severity": "Critical",
+    "affected_modules": [],
+    "likely_root_cause": null,
+    "suggested_fix": null,
+    "confidence": 93,
+    "signature": "034602bf8b257f97d4ff"
+  },
+  "related_failures": []
+}

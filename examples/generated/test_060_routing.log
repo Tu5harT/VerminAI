@@ -1,0 +1,16 @@
+[ERROR] Multiple Driver Conflict
+
+Signal:
+data_out
+
+Driver 1:
+alu_unit.result
+
+Driver 2:
+control_unit.override_data
+
+Location:
+cpu_core.v
+
+Status:
+SYNTHESIS FAILED

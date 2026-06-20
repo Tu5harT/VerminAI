@@ -1,0 +1,10 @@
+
+Run: regression_case_8
+Seed: 1621242
+INFO: compiling ...
+WARNING: something happened but recovered
+Simulation log
+FATAL: assertion failed at time 12345 ps
+assertion failed: expected handshake
+Module instance: Memory_Controller #750
+

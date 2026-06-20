@@ -1,0 +1,8 @@
+
+Run: regression_case_54
+Seed: 51981
+WARNING: something happened but recovered
+Timing analysis report
+setup violation: path delay exceeded constraint
+Slack: -1.20ns (violated)
+ERROR: setup violation for u_core/u_alu/u_mul

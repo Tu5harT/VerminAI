@@ -1,0 +1,8 @@
+
+Run: regression_case_12
+Seed: 841304
+INFO: compiling ...
+WARNING: something happened but recovered
+[CDC] Clock domain crossing detected
+asynchronous clock domains without synchronizer
+ERROR: cdc violation on path u_mem/addr_q -> u_mem/addr_d

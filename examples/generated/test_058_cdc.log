@@ -1,0 +1,9 @@
+
+Run: regression_case_58
+Seed: 584273
+INFO: running stage ...
+[CDC] Clock domain crossing detected
+asynchronous clock domains without synchronizer
+ERROR: cdc violation on path u_mem/addr_q -> u_mem/addr_d
+Module instance: u_wb_cache #3164
+

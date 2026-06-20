@@ -1,0 +1,7 @@
+[REG] Starting regression test2
+
+ERROR: Setup violation detected: slack -0.12ns
+Affected module: ALU
+Context: failing path has excessive combinational delay
+
+Simulation ended with failure.

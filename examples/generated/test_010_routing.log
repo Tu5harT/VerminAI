@@ -1,0 +1,8 @@
+
+Run: regression_case_10
+Seed: 1433504
+INFO: compiling ...
+WARNING: something happened but recovered
+INFO: running stage ...
+Routing congestion detected
+ERROR: routing congestion in region Core Region 4 (congestion score 0.93)

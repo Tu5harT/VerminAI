@@ -1,0 +1,53 @@
+Metadata-Version: 2.1
+Name: verimind-ai
+Version: 0.1.0
+Summary: VERIMIND AI - RTL Verification Failure Triage and Debugging Assistant (CLI-first)
+Author: VERIMIND AI
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: rich>=13.7.1
+Requires-Dist: typer>=0.12.3
+Requires-Dist: pydantic>=2.8.2
+Requires-Dist: python-json-logger>=2.0.7
+Requires-Dist: sentence-transformers>=3.0.1
+Requires-Dist: scikit-learn>=1.5.1
+Requires-Dist: numpy>=1.26.4
+Provides-Extra: dev
+Requires-Dist: pytest>=8.2.2; extra == "dev"
+
+# VERIMIND AI
+
+VERIMIND AI is a terminal-first RTL verification failure triage assistant.
+
+## Install (editable)
+```bash
+pip install -e .
+```
+
+## Usage
+### Analyze a single log
+```bash
+verimind analyze path/to/simulation.log
+```
+
+### Triage a regression folder
+```bash
+verimind triage path/to/regression_results/
+```
+
+A markdown report is generated at:
+- `regression_results/regression_report.md`
+
+## How it works (MVP)
+- Parser: regex-based detection of likely failures and affected modules
+- Classification: assigns failure type + severity + confidence heuristically
+- Root cause & fix: uses local knowledge base templates
+- Clustering (regression): embeddings via `sentence-transformers` + clustering via `sklearn`
+- Memory: SQLite store tracks failure signatures and historical outcomes (MVP: records as “not succeeded yet”)
+
+## Project layout
+- `verimind_ai/cli.py`: Typer CLI
+- `verimind_ai/pipeline/orchestrator.py`: orchestration for analyze/triage/report
+- `verimind_ai/agents/*`: parser/classification/root-cause/fix/clustering/report
+- `verimind_ai/memory/sqlite_store.py`: failure memory

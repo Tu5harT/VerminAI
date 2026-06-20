@@ -1,0 +1,9 @@
+
+Run: regression_case_44
+Seed: 330820
+WARNING: something happened but recovered
+INFO: running stage ...
+Routing congestion detected
+ERROR: routing congestion in region Core Region 4 (congestion score 0.93)
+Module instance: Memory_Controller #4002
+

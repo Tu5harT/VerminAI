@@ -1,0 +1,8 @@
+
+Run: regression_case_50
+Seed: 234617
+WARNING: something happened but recovered
+Linting stage summary
+ERROR: lint violation: signal width mismatch at u_top/u_if.
+Module instance: u_if #7007
+

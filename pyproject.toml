@@ -1,0 +1,40 @@
+[project]
+name = "verimind-ai"
+version = "0.1.0"
+description = "VERIMIND AI - RTL Verification Failure Triage and Debugging Assistant (CLI-first)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "VERIMIND AI" }]
+
+dependencies = [
+  "rich>=13.7.1",
+  "typer>=0.12.3",
+  "pydantic>=2.8.2",
+  "python-json-logger>=2.0.7",
+  "sentence-transformers>=3.0.1",
+  "scikit-learn>=1.5.1",
+  "numpy>=1.26.4",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2.2",
+]
+
+[tool.typer]
+# Typer uses module path via entry point; kept for clarity.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=69.5.1", "wheel>=0.43.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["verimind_ai*"]
+
+[project.scripts]
+verimind = "verimind_ai.cli:app"

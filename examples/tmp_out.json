@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-20T15:20:04.346690Z",
+  "input": {
+    "logfile": "examples\\generated\\test_035_lint.log"
+  },
+  "failure": {
+    "raw_message": "ERROR: lint violation: signal width mismatch at u_top/u_if.",
+    "failure_type": "Lint / Rule Violation",
+    "severity": "Critical",
+    "affected_modules": [],
+    "likely_root_cause": "Lint violation likely stems from width/type mismatches or unintended truncation/extension.",
+    "suggested_fix": "Inspect lint rule IDs and the exact source locations; apply the targeted fix rather than broad refactors.",
+    "confidence": 87,
+    "signature": "6e20ad9fc2f2bd597722"
+  },
+  "related_failures": []
+}

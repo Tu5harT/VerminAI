@@ -1,0 +1,10 @@
+
+Run: regression_case_27
+Seed: 499132
+WARNING: something happened but recovered
+INFO: running stage ...
+[CDC] Clock domain crossing detected
+asynchronous clock domains without synchronizer
+ERROR: cdc violation on path u_mem/addr_q -> u_mem/addr_d
+Module instance: Memory_Controller #5413
+

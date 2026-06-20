@@ -1,0 +1,10 @@
+
+Run: regression_case_9
+Seed: 1749257
+INFO: compiling ...
+INFO: running stage ...
+[CDC] Clock domain crossing detected
+asynchronous clock domains without synchronizer
+ERROR: cdc violation on path u_mem/addr_q -> u_mem/addr_d
+Module instance: u_alu #4554
+

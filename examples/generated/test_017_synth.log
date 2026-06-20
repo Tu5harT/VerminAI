@@ -1,0 +1,8 @@
+
+Run: regression_case_17
+Seed: 1160199
+WARNING: something happened but recovered
+Synthesis failed
+ERROR: synthesis error: failed to elaborate module u_wb_cache
+Module instance: u_alu #8669
+

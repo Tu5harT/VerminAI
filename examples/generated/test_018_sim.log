@@ -1,0 +1,9 @@
+
+Run: regression_case_18
+Seed: 1611869
+INFO: running stage ...
+INFO: compiling ...
+WARNING: something happened but recovered
+Simulation log
+FATAL: assertion failed at time 12345 ps
+assertion failed: expected handshake

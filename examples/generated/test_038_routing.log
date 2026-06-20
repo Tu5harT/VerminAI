@@ -1,0 +1,15 @@
+[ERROR] CDC-1023
+
+Signal 'data_valid'
+crosses from clk_A domain
+to clk_B domain
+without synchronization.
+
+Module:
+memory_controller
+
+Source Register:
+data_valid_ff
+
+Destination Register:
+cache_data_ff

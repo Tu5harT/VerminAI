@@ -1,0 +1,21 @@
+[ERROR] Signal Has No Driver
+
+Signal:
+mem_write_enable
+
+Module:
+memory_controller
+
+Location:
+memory_controller.v:187
+
+Description:
+Signal 'mem_write_enable' is declared but is never assigned a value.
+
+Impact:
+Output port may remain in an undefined state.
+
+Status:
+SYNTHESIS FAILED
+
+

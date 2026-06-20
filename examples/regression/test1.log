@@ -1,0 +1,7 @@
+[REG] Starting regression test1
+
+ERROR: CDC violation detected between async clock domains
+Affected module: Memory_Controller
+Context: crossing control signal without synchronizer
+
+Simulation ended with fatal error.
